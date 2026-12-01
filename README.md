@@ -91,7 +91,7 @@ If any check fails, show me the error and how you would fix it, and wait.
 
 </details>
 
-Every day, your Catalog Manager checks for new issues and pull requests and tells you about them. Other people can suggest changes to your bots, but only you add bots to your catalog.
+Your Catalog Manager messages you as soon as someone opens a pull request, and checks for new issues every Monday. Other people can suggest changes to your bots, but only you add bots to your catalog.
 
 ### 3. Keep Up With the Template
 
