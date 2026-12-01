@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- The "Check the catalog" routine changed. It now runs once a week, on Monday at 9:00, instead of every day. On Mondays it still looks for new issues and pull requests and checks for template updates.
+- It also wakes the moment someone opens a pull request in your catalog, triages just that one, and sends you one short message. Setting up a catalog adds this trigger. For an existing catalog, the Catalog Manager offers to add it on its first Monday check after you update.
+- If the routine can't take a GitHub trigger, it stays on its Monday schedule and tells you.
+
 ## 1.1.7
 
 - Setting up a catalog now ends with its link preview. The Catalog Manager uploads the card with your catalog's logo and your name as the repository's social preview, or gives you the image and the clicks when it can't. It does the same after a template update that changes the card.

@@ -23,7 +23,7 @@
 <!-- bots:start -->
 <table>
 <tr><th width="122"></th><th>Bot</th><th>Description</th><th width="190"></th></tr>
-<tr><td width="122" align="center"><img src="bots/catalog-manager/avatar.svg" width="96" height="96" alt=""></td><td><a href="bots/catalog-manager"><b>Catalog Manager</b></a><br><sub>v1.1.7</sub></td><td>Sets up your own Bot Catalog repository and runs it for you. It shares your bots, keeps them up to date, and keeps your catalog current with the template.</td><td width="190" align="center"><a href="https://x.ai/bot/pIcj3rYBnbJhiZCCgVZh4"><img src="assets/add-grok-bot.svg" width="164" alt="Add Grok Bot"></a></td></tr>
+<tr><td width="122" align="center"><img src="bots/catalog-manager/avatar.svg" width="96" height="96" alt=""></td><td><a href="bots/catalog-manager"><b>Catalog Manager</b></a><br><sub>v1.2.0</sub></td><td>Sets up your own Bot Catalog repository and runs it for you. It shares your bots, keeps them up to date, and keeps your catalog current with the template.</td><td width="190" align="center"><a href="https://x.ai/bot/pIcj3rYBnbJhiZCCgVZh4"><img src="assets/add-grok-bot.svg" width="164" alt="Add Grok Bot"></a></td></tr>
 </table>
 <!-- bots:end -->
 
@@ -91,7 +91,7 @@ If any check fails, show me the error and how you would fix it, and wait.
 
 </details>
 
-Every day, your Catalog Manager checks for new issues and pull requests and tells you about them. Other people can suggest changes to your bots, but only you add bots to your catalog.
+Your Catalog Manager messages you as soon as someone opens a pull request, and checks for new issues every Monday. Other people can suggest changes to your bots, but only you add bots to your catalog.
 
 ### 3. Keep Up With the Template
 
